@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "976489386230",
+    "project_id": "campusshare-f1762",
+    "storage_bucket": "campusshare-f1762.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976489386230:android:a36bb4ef8514061dca1cd7",
+        "android_client_info": {
+          "package_name": "com.campusshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKxlhx9KxqdxSZT0nHsCJI_N4zZLJcWxc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_activity_register.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/color_chip_selector.xml.flat",
+        "source": "com.campusshare.app-main-38:/color/chip_selector.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_circle_bg_orange.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/circle_bg_orange.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_item_downloaded_file.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/item_downloaded_file.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/xml_file_paths.xml.flat",
+        "source": "com.campusshare.app-main-38:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_circle_bg_green.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/circle_bg_green.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_activity_simple_list.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/activity_simple_list.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_ic_lock.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_activity_home.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_activity_upload.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/activity_upload.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_ic_attach_file.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/ic_attach_file.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_ic_upload.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/ic_upload.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_activity_login.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_ic_email.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_item_material.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/item_material.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_circle_bg_blue.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/circle_bg_blue.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_ic_open.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/ic_open.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_item_simple_list.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/item_simple_list.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_activity_my_downloads.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/activity_my_downloads.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.campusshare.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/menu_menu_home.xml.flat",
+        "source": "com.campusshare.app-main-38:/menu/menu_home.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/xml_data_extraction_rules.xml.flat",
+        "source": "com.campusshare.app-main-38:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_ic_person.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/xml_backup_rules.xml.flat",
+        "source": "com.campusshare.app-main-38:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_activity_splash.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.campusshare.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/layout_activity_material_list.xml.flat",
+        "source": "com.campusshare.app-main-38:/layout/activity_material_list.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_ic_download.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/ic_download.xml"
+    },
+    {
+        "merged": "com.campusshare.app-debug-36:/drawable_ic_logout.xml.flat",
+        "source": "com.campusshare.app-main-38:/drawable/ic_logout.xml"
+    }
+]

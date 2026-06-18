@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#0288D1</color>
+    <color name="background">#F5F7FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="cat_assignment">#FF9800</color>
+    <color name="cat_micro_project">#9C27B0</color>
+    <color name="cat_notes">#2196F3</color>
+    <color name="cat_practical">#4CAF50</color>
+    <color name="cat_question_paper">#FF5722</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="error">#F44336</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#1976D2</color>
+    <color name="ripple">#1A1565C0</color>
+    <color name="success">#4CAF50</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="warning">#FF9800</color>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_subtitle">16sp</dimen>
+    <dimen name="text_title">20sp</dimen>
+    <string name="access_offline">Access downloaded files offline</string>
+    <string name="all">All</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="app_name">CampusShare</string>
+    <string name="app_tagline">Student Resource Sharing Platform</string>
+    <string name="assignment">Assignment</string>
+    <string name="browse_materials">Browse study materials by branch</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirm">Delete this file?</string>
+    <string name="description_hint">Enter description (optional)</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="download_failed">Download failed. Check your connection.</string>
+    <string name="download_success">Downloaded successfully!</string>
+    <string name="downloading">Downloading…</string>
+    <string name="email">Email</string>
+    <string name="error_email_empty">Please enter your email</string>
+    <string name="error_email_invalid">Please enter a valid email</string>
+    <string name="error_name_empty">Please enter your full name</string>
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_password_empty">Please enter your password</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_pdf_only">Only PDF files are supported</string>
+    <string name="error_select_branch">Please select a branch</string>
+    <string name="error_select_category">Please select a category</string>
+    <string name="error_select_file">Please select a PDF file</string>
+    <string name="error_select_semester">Please select a semester</string>
+    <string name="error_select_subject">Please select a subject</string>
+    <string name="error_title_empty">Please enter a title</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="full_name">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">976489386230</string>
+    <string name="google_api_key" translatable="false">AIzaSyAKxlhx9KxqdxSZT0nHsCJI_N4zZLJcWxc</string>
+    <string name="google_app_id" translatable="false">1:976489386230:android:a36bb4ef8514061dca1cd7</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAKxlhx9KxqdxSZT0nHsCJI_N4zZLJcWxc</string>
+    <string name="google_storage_bucket" translatable="false">campusshare-f1762.firebasestorage.app</string>
+    <string name="learn">Learn</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="micro_project">Micro Project</string>
+    <string name="my_downloads">My Downloads</string>
+    <string name="no_downloads">No downloaded files yet.\nBrowse materials to download.</string>
+    <string name="no_materials">No materials available.\nBe the first to upload!</string>
+    <string name="notes">Notes</string>
+    <string name="open">Open</string>
+    <string name="password">Password</string>
+    <string name="practical">Practical</string>
+    <string name="project_id" translatable="false">campusshare-f1762</string>
+    <string name="question_paper">Question Paper</string>
+    <string name="register">Register</string>
+    <string name="select_branch">Select Branch</string>
+    <string name="select_pdf">Select PDF File</string>
+    <string name="select_semester">Select Semester</string>
+    <string name="select_subject">Select Subject</string>
+    <string name="share_materials">Share notes with fellow students</string>
+    <string name="study_materials">Study Materials</string>
+    <string name="title_hint">Enter title (e.g., Unit 1 Notes)</string>
+    <string name="upload">Upload</string>
+    <string name="upload_failed">Upload failed. Please try again.</string>
+    <string name="upload_material">Upload Material</string>
+    <string name="upload_success">Material uploaded successfully!</string>
+    <string name="uploading">Uploading…</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="yes">Yes</string>
+    <style name="ButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="CardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+    </style>
+    <style name="CategoryChip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="android:textSize">13sp</item>
+        <item name="chipCornerRadius">20dp</item>
+    </style>
+    <style name="OutlinedButtonStyle" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="TextInputStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+    <style name="Theme.CampusShare" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/text_on_primary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+    </style>
+    <style name="Theme.CampusShare.Splash" parent="Theme.CampusShare">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/primary</item>
+    </style>
+    <style name="ToolbarStyle" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:elevation">4dp</item>
+    </style>
+</resources>

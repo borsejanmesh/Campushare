@@ -1,0 +1,248 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.campusshare"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:6:5-67
+12-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:7:5-79
+13-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:7:22-76
+14    <uses-permission
+14-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:8:5-9:38
+15        android:name="android.permission.READ_EXTERNAL_STORAGE"
+15-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:8:22-77
+16        android:maxSdkVersion="32" />
+16-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:9:9-35
+17    <uses-permission
+17-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:10:5-11:38
+18        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+18-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:10:22-78
+19        android:maxSdkVersion="29" />
+19-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:11:9-35
+20    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+20-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:12:5-76
+20-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:12:22-73
+21
+22    <permission
+22-->[androidx.core:core:1.13.1] C:\Users\DELL\.gradle\caches\8.13\transforms\7a451563ebf5f5c03a50245456773953\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+23        android:name="com.campusshare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.13.1] C:\Users\DELL\.gradle\caches\8.13\transforms\7a451563ebf5f5c03a50245456773953\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.13.1] C:\Users\DELL\.gradle\caches\8.13\transforms\7a451563ebf5f5c03a50245456773953\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.campusshare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.13.1] C:\Users\DELL\.gradle\caches\8.13\transforms\7a451563ebf5f5c03a50245456773953\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.13.1] C:\Users\DELL\.gradle\caches\8.13\transforms\7a451563ebf5f5c03a50245456773953\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:14:5-57:19
+29        android:allowBackup="true"
+29-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:15:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.13.1] C:\Users\DELL\.gradle\caches\8.13\transforms\7a451563ebf5f5c03a50245456773953\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+31        android:dataExtractionRules="@xml/data_extraction_rules"
+31-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:16:9-65
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+34        android:fullBackupContent="@xml/backup_rules"
+34-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:17:9-54
+35        android:icon="@mipmap/ic_launcher"
+35-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:18:9-43
+36        android:label="@string/app_name"
+36-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:19:9-41
+37        android:roundIcon="@mipmap/ic_launcher_round"
+37-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:20:9-54
+38        android:supportsRtl="true"
+38-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:21:9-35
+39        android:testOnly="true"
+40        android:theme="@style/Theme.CampusShare"
+40-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:22:9-49
+41        android:usesCleartextTraffic="true" >
+41-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:23:9-44
+42
+43        <!-- Splash / Launcher Activity -->
+44        <activity
+44-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:27:9-35:20
+45            android:name="com.campusshare.activities.SplashActivity"
+45-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:28:13-54
+46            android:exported="true"
+46-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:29:13-36
+47            android:theme="@style/Theme.CampusShare.Splash" >
+47-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:30:13-60
+48            <intent-filter>
+48-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:31:13-34:29
+49                <action android:name="android.intent.action.MAIN" />
+49-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:32:17-69
+49-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:32:25-66
+50
+51                <category android:name="android.intent.category.LAUNCHER" />
+51-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:33:17-77
+51-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:33:27-74
+52            </intent-filter>
+53        </activity>
+54        <activity
+54-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:37:9-87
+55            android:name="com.campusshare.activities.LoginActivity"
+55-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:37:19-59
+56            android:exported="false" />
+56-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:37:60-84
+57        <activity
+57-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:38:9-90
+58            android:name="com.campusshare.activities.RegisterActivity"
+58-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:38:19-62
+59            android:exported="false" />
+59-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:38:63-87
+60        <activity
+60-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:39:9-86
+61            android:name="com.campusshare.activities.HomeActivity"
+61-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:39:19-58
+62            android:exported="false" />
+62-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:39:59-83
+63        <activity
+63-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:40:9-88
+64            android:name="com.campusshare.activities.BranchActivity"
+64-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:40:19-60
+65            android:exported="false" />
+65-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:40:61-85
+66        <activity
+66-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:41:9-90
+67            android:name="com.campusshare.activities.SemesterActivity"
+67-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:41:19-62
+68            android:exported="false" />
+68-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:41:63-87
+69        <activity
+69-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:42:9-89
+70            android:name="com.campusshare.activities.SubjectActivity"
+70-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:42:19-61
+71            android:exported="false" />
+71-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:42:62-86
+72        <activity
+72-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:43:9-94
+73            android:name="com.campusshare.activities.MaterialListActivity"
+73-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:43:19-66
+74            android:exported="false" />
+74-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:43:67-91
+75        <activity
+75-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:44:9-88
+76            android:name="com.campusshare.activities.UploadActivity"
+76-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:44:19-60
+77            android:exported="false" />
+77-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:44:61-85
+78        <activity
+78-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:45:9-93
+79            android:name="com.campusshare.activities.MyDownloadsActivity"
+79-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:45:19-65
+80            android:exported="false" />
+80-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:45:66-90
+81
+82        <!-- FileProvider for opening downloaded PDFs -->
+83        <provider
+84            android:name="androidx.core.content.FileProvider"
+84-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:49:13-62
+85            android:authorities="com.campusshare.provider"
+85-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:50:13-60
+86            android:exported="false"
+86-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:51:13-37
+87            android:grantUriPermissions="true" >
+87-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:52:13-47
+88            <meta-data
+88-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:53:13-55:54
+89                android:name="android.support.FILE_PROVIDER_PATHS"
+89-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:54:17-67
+90                android:resource="@xml/file_paths" />
+90-->D:\ClaudeAI\CampusShare\app\src\main\AndroidManifest.xml:55:17-51
+91        </provider>
+92        <provider
+92-->[io.github.jan-tennert.supabase:storage-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\61c2f2b65ce7bc50f6307b1d88507f65\transformed\jetified-storage-kt\AndroidManifest.xml:9:9-17:20
+93            android:name="androidx.startup.InitializationProvider"
+93-->[io.github.jan-tennert.supabase:storage-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\61c2f2b65ce7bc50f6307b1d88507f65\transformed\jetified-storage-kt\AndroidManifest.xml:10:13-67
+94            android:authorities="com.campusshare.androidx-startup"
+94-->[io.github.jan-tennert.supabase:storage-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\61c2f2b65ce7bc50f6307b1d88507f65\transformed\jetified-storage-kt\AndroidManifest.xml:11:13-68
+95            android:exported="false" >
+95-->[io.github.jan-tennert.supabase:storage-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\61c2f2b65ce7bc50f6307b1d88507f65\transformed\jetified-storage-kt\AndroidManifest.xml:12:13-37
+96            <meta-data
+96-->[io.github.jan-tennert.supabase:storage-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\61c2f2b65ce7bc50f6307b1d88507f65\transformed\jetified-storage-kt\AndroidManifest.xml:14:13-16:52
+97                android:name="io.github.jan.supabase.storage.SupabaseInitializer"
+97-->[io.github.jan-tennert.supabase:storage-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\61c2f2b65ce7bc50f6307b1d88507f65\transformed\jetified-storage-kt\AndroidManifest.xml:15:17-82
+98                android:value="androidx.startup" />
+98-->[io.github.jan-tennert.supabase:storage-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\61c2f2b65ce7bc50f6307b1d88507f65\transformed\jetified-storage-kt\AndroidManifest.xml:16:17-49
+99            <meta-data
+99-->[io.github.jan-tennert.supabase:auth-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\aa63eff129eed97c79cf2181698a9542\transformed\jetified-auth-kt\AndroidManifest.xml:14:13-16:52
+100                android:name="io.github.jan.supabase.auth.SupabaseInitializer"
+100-->[io.github.jan-tennert.supabase:auth-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\aa63eff129eed97c79cf2181698a9542\transformed\jetified-auth-kt\AndroidManifest.xml:15:17-79
+101                android:value="androidx.startup" />
+101-->[io.github.jan-tennert.supabase:auth-kt-android:3.6.0] C:\Users\DELL\.gradle\caches\8.13\transforms\aa63eff129eed97c79cf2181698a9542\transformed\jetified-auth-kt\AndroidManifest.xml:16:17-49
+102            <meta-data
+102-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.13\transforms\f9e4d007184e2335bc7a2ff60bca4d0f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+103                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+103-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.13\transforms\f9e4d007184e2335bc7a2ff60bca4d0f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+104                android:value="androidx.startup" />
+104-->[androidx.emoji2:emoji2:1.2.0] C:\Users\DELL\.gradle\caches\8.13\transforms\f9e4d007184e2335bc7a2ff60bca4d0f\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+105            <meta-data
+105-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\DELL\.gradle\caches\8.13\transforms\5dd13c84107b9d9a85969d01eb6d457d\transformed\jetified-lifecycle-process-2.10.0\AndroidManifest.xml:29:13-31:52
+106                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+106-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\DELL\.gradle\caches\8.13\transforms\5dd13c84107b9d9a85969d01eb6d457d\transformed\jetified-lifecycle-process-2.10.0\AndroidManifest.xml:30:17-78
+107                android:value="androidx.startup" />
+107-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\DELL\.gradle\caches\8.13\transforms\5dd13c84107b9d9a85969d01eb6d457d\transformed\jetified-lifecycle-process-2.10.0\AndroidManifest.xml:31:17-49
+108            <meta-data
+108-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] C:\Users\DELL\.gradle\caches\8.13\transforms\36ec9c59cca86995441601a696a120d0\transformed\jetified-multiplatform-settings-no-arg-debug\AndroidManifest.xml:29:13-31:52
+109                android:name="com.russhwolf.settings.SettingsInitializer"
+109-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] C:\Users\DELL\.gradle\caches\8.13\transforms\36ec9c59cca86995441601a696a120d0\transformed\jetified-multiplatform-settings-no-arg-debug\AndroidManifest.xml:30:17-74
+110                android:value="androidx.startup" />
+110-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.3.0] C:\Users\DELL\.gradle\caches\8.13\transforms\36ec9c59cca86995441601a696a120d0\transformed\jetified-multiplatform-settings-no-arg-debug\AndroidManifest.xml:31:17-49
+111            <meta-data
+111-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+112                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+113                android:value="androidx.startup" />
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+114        </provider>
+115
+116        <receiver
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+117            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+118            android:directBootAware="false"
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+119            android:enabled="true"
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+120            android:exported="true"
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+121            android:permission="android.permission.DUMP" >
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+123                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+126                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+129                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+130            </intent-filter>
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+132                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+132-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+132-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\DELL\.gradle\caches\8.13\transforms\6a035e142ec3541792bcb5e6b570c37b\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+133            </intent-filter>
+134        </receiver>
+135    </application>
+136
+137</manifest>

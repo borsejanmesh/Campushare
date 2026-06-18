@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">976489386230</string>
+    <string name="google_api_key" translatable="false">AIzaSyAKxlhx9KxqdxSZT0nHsCJI_N4zZLJcWxc</string>
+    <string name="google_app_id" translatable="false">1:976489386230:android:a36bb4ef8514061dca1cd7</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAKxlhx9KxqdxSZT0nHsCJI_N4zZLJcWxc</string>
+    <string name="google_storage_bucket" translatable="false">campusshare-f1762.firebasestorage.app</string>
+    <string name="project_id" translatable="false">campusshare-f1762</string>
+</resources>
